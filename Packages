@@ -1053,6 +1053,23 @@ Description: CrackTool5 中文修复包(rootless)，如果插件更新了，需�
 Author: 妖刀
 Name: CrackTool5 中文修复包(rootless)
 
+Package: com.icraze.boringsslcertfix
+Version: 1.2
+Architecture: iphoneos-arm64e
+Maintainer: iCraze
+Installed-Size: 136
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 12.0)
+Filename: ./debs/iphoneos-arm64e/com.icraze.boringsslcertfix_1.2_iphoneos-arm64e.deb
+Size: 4358
+MD5sum: b1533c4b8be0de8a78f7ad6a2c69fffa
+SHA1: 34ce5c82f956c4ec00fdde465e76947624811236
+SHA256: 6f7748b1d8ced455973f5b04525125d01f089a266a4cde206760b60371ec4a64
+Section: Tweaks
+Description: Backport of the CVE-2026-114015 BoringSSL leaf certificate validation fix
+Author: iCraze
+Name: BoringSSLCertFix
+
 Package: com.jontelang.snapper3
 Version: 1.2.1
 Architecture: iphoneos-arm64e
